@@ -1,0 +1,14 @@
+### Cloud Computing & Web Komunitas
+Kita tahu tidak semua website dikelola oleh perusahaan besar serta dengan modal yang besar pula, faktanya lebih banyak website dikembangkan dan dikelola secara personal oleh orang-orang baik yang ingin berkonstribusi secara global. Sayangnya mengelola website itu buka pekerjaan mudah, dan menarik konstributor juga bukan pekerjaan mudah, sederhananya tidak ada orang yang mau menjadi penulis untuk mengisi artikel pada website kita tanpa mendapatkan keuntungan apapun. Kondisi kita, jangankan untuk membayar orang lain untuk menulis artikel, bahkan untuk mempertahankan website tetap online sepanjang tahun saja kita kesulitan dan seringkali ragus-ragu, padahal biaya yang harus kita keluarkan masih dibawah Rp. 500.000,00 dalam setahun-nya.
+
+Kita bisa saja mendownload dan memasang Aplikasi Seperti Wordpress, Wiki, Opencart, Moodle tapi hanya dengan mendownload dan berhasil mengonlinkan-nya pekerjaan kita bukan berarti selesai, yang ada justru pekerjaan kita semakin bertambah dan waktu yang kita habiskan dalam hidup dengan sia-sia semakin banyak, ini tentu bukan kondisi ideal, yang ada kita semakin merugi dari hari-kehari.
+
+Sepuluh tahun saya sudah mencari opensource yang memang didesain untuk membantu mengembangkan Aplikasi Cloud Computing dan perduli dengan kebutuhan dasar calon penggunan-nya dalam merintis Bisnis Digital, tapi hingga kini pencarian saya belum menemukan hasil ratusan CMS, ribuan Aplikasi Opensource sudah saya install dan coba. Hasil-nya semua Opensource hanya membantu kita dengan menyediakan fasilitas manajemen content dan layout website, selebihnya tentang bagaimana kita akan membangun bisnis digital dan membesarkan website adalah benar-benar tugas yang harus kita tanggung sendiri.
+
+Framework Senimandigital hadir, bukan hanya untuk mempermudahan pengadaan dan pengembangan website, tapi juga terus mencoba membantu anda membangun pondasi bisnis digital berbasis komunitas dengan menyediakan library yang dibutuhkan untuk menyediakan layanan Cloud Computing.
+
+Aplikasi Senimandigital benar-benar sangat baik digunakan oleh anda yang ingin membangun Aplikasi Cloud Computing dan website yang dikelola berbasis komunitas.
+
+* Deskripsi: Disetiap halaman tersedia deskripsi yang bisa di isi dengan informasi tentang halaman yang terkait. menulis Deskripsi untuk setiap halaman bukanlah pekerjaan ringan, hebatnya Aplikasi yang anda buat menggunakan Senimandigital Framework membuka peluang konstribusi dari para member, sehingga setiap member dapat memutakhirkan Deskripsi untuk setiap halaman.
+* Konstribusi: Senimandigital Framework mencatat setiap konstribusi yang diterima dan otomatis memberikan point kepada konstributor, anda bisa mengatur secara sfesifik berapa point yang didapat untuk setiap klasifikasi konstribusi dan anda juga bisa mengatur point ini nantinya akan digunakan seperti apa.
+* Dynamic Content: Penulis artikel sudah banyak di Internet, tulisan mereka semua bagus
