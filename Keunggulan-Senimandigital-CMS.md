@@ -12,3 +12,16 @@ Aplikasi Senimandigital benar-benar sangat baik digunakan oleh anda yang ingin m
 * Deskripsi: Disetiap halaman tersedia deskripsi yang bisa di isi dengan informasi tentang halaman yang terkait. menulis Deskripsi untuk setiap halaman bukanlah pekerjaan ringan, hebatnya Aplikasi yang anda buat menggunakan Senimandigital Framework membuka peluang konstribusi dari para member, sehingga setiap member dapat memutakhirkan Deskripsi untuk setiap halaman.
 * Konstribusi: Senimandigital Framework mencatat setiap konstribusi yang diterima dan otomatis memberikan point kepada konstributor, anda bisa mengatur secara sfesifik berapa point yang didapat untuk setiap klasifikasi konstribusi dan anda juga bisa mengatur point ini nantinya akan digunakan seperti apa.
 * Dynamic Content: Penulis artikel sudah banyak di Internet, tulisan mereka semua bagus
+
+### Magic Programming
+
+#### Kemandirian
+
+Ini adalah konsep pemrograman berdasarkan presfektif junior dan senior. dimana sebuah element baru yang kita buat dapat mempengaruhi perilaku senior-nya. 
+
+```html
+<input type="text" name="article_slug" slug-from="article_label" />
+```
+Dengan cara ini kita tidak perlu merevisi Element Senior, ketika menambahkan Element junior dikemudian hari. Dengan cara ini pula, programmer dapat terus bekerja maju kedepan tanpa harus membuang-buang waktu merevisi element yang lain.
+
+Ini adalah konsep OOP yang sebenarnya, dimana konsep ini bukan sekedar penerapan Arsitektur belaka.
