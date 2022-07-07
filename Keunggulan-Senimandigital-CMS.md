@@ -1,4 +1,4 @@
-### Cloud Computing & Web Komunitas
+# Cloud Computing & Web Komunitas
 Kita tahu tidak semua website dikelola oleh perusahaan besar serta dengan modal yang besar pula, faktanya lebih banyak website dikembangkan dan dikelola secara personal oleh orang-orang baik yang ingin berkonstribusi secara global. Sayangnya mengelola website itu buka pekerjaan mudah, dan menarik konstributor juga bukan pekerjaan mudah, sederhananya tidak ada orang yang mau menjadi penulis untuk mengisi artikel pada website kita tanpa mendapatkan keuntungan apapun. Kondisi kita, jangankan untuk membayar orang lain untuk menulis artikel, bahkan untuk mempertahankan website tetap online sepanjang tahun saja kita kesulitan dan seringkali ragus-ragu, padahal biaya yang harus kita keluarkan masih dibawah Rp. 500.000,00 dalam setahun-nya.
 
 Kita bisa saja mendownload dan memasang Aplikasi Seperti Wordpress, Wiki, Opencart, Moodle tapi hanya dengan mendownload dan berhasil mengonlinkan-nya pekerjaan kita bukan berarti selesai, yang ada justru pekerjaan kita semakin bertambah dan waktu yang kita habiskan dalam hidup dengan sia-sia semakin banyak, ini tentu bukan kondisi ideal, yang ada kita semakin merugi dari hari-kehari.
@@ -11,11 +11,17 @@ Aplikasi Senimandigital benar-benar sangat baik digunakan oleh anda yang ingin m
 
 * Deskripsi: Disetiap halaman tersedia deskripsi yang bisa di isi dengan informasi tentang halaman yang terkait. menulis Deskripsi untuk setiap halaman bukanlah pekerjaan ringan, hebatnya Aplikasi yang anda buat menggunakan Senimandigital Framework membuka peluang konstribusi dari para member, sehingga setiap member dapat memutakhirkan Deskripsi untuk setiap halaman.
 * Konstribusi: Senimandigital Framework mencatat setiap konstribusi yang diterima dan otomatis memberikan point kepada konstributor, anda bisa mengatur secara sfesifik berapa point yang didapat untuk setiap klasifikasi konstribusi dan anda juga bisa mengatur point ini nantinya akan digunakan seperti apa.
-* Dynamic Content: Penulis artikel sudah banyak di Internet, tulisan mereka semua bagus
+* Dynamic Content: Penulis artikel sudah banyak di Internet, tulisan mereka semua bagus dan dapat menjelaskan apapun yang ingin kita ketahui, tapi kebutuhan kita tentu tidak hanya sekedar ingin tahu, tapi juga kemudahan dalam praktek dan integrasi wawasan yang baru kita perolah kedalam aplikasi yang tengah kita bangun.
 
-### Magic Programming
+# Magic Programming
 
-#### Kemandirian
+Magic programming adalah penerapan konsep pemrograman tingkat tinggi yang bertujuan:
+1. Automatisasi Kerja.
+2. Migrasi Aplikasi Lintas Framework dan bahkan lintas Bahasa Pemrograman.
+
+Penerapan Magic Programming tidak akan pernah di capai dengan tanpa kesengajaan, karena Magic Programing murni merupakan hasil kerja keras dan dedikasi penuh dari seorang programmer, didalam algoritma yang menerapkan Konsep Magic Programming akan terasa sekali adanya strategi dan kebijaksanaan dari penulis-nya.
+
+## Kemandirian
 
 Ini adalah konsep pemrograman berdasarkan presfektif junior dan senior. dimana sebuah element baru yang kita buat dapat mempengaruhi perilaku senior-nya. 
 
