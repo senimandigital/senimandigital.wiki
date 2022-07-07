@@ -21,6 +21,10 @@ Magic programming adalah penerapan konsep pemrograman tingkat tinggi yang bertuj
 
 Penerapan Magic Programming tidak akan pernah di capai dengan tanpa kesengajaan, karena Magic Programing murni merupakan hasil kerja keras dan dedikasi penuh dari seorang programmer, didalam algoritma yang menerapkan Konsep Magic Programming akan terasa sekali adanya strategi dan kebijaksanaan dari penulis-nya.
 
+## Auto Pilot
+
+Keunggulan penerapan Magic Programming yang pertama adalah Automatisasi Kerja.
+
 ## Kemandirian
 
 Ini adalah konsep pemrograman berdasarkan presfektif junior dan senior. dimana sebuah element baru yang kita buat dapat mempengaruhi perilaku senior-nya. 
